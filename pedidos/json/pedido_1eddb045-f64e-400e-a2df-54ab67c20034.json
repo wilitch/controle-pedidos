@@ -1,0 +1,28 @@
+{
+  "id" : "1eddb045-f64e-400e-a2df-54ab67c20034",
+  "cliente" : {
+    "id" : "79012cb0-7569-4cab-a5da-9dcf3315c258",
+    "nome" : "Ana Maria",
+    "email" : "anamaria@gmail.com"
+  },
+  "dataHora" : "2026-08-08",
+  "valor" : 10300.0,
+  "status" : "PENDENTE",
+  "itensPedido" : [ {
+    "id" : "9215f4fd-f30c-4aa8-9bad-f9fef52121f5",
+    "produto" : {
+      "id" : "3b730e52-875b-4d40-9895-ec51c7d3de46",
+      "nome" : "Notebook Dell",
+      "preco" : 5000.0
+    },
+    "quantidade" : 2
+  }, {
+    "id" : "d277cc92-8483-46dd-9cef-00095c8045cc",
+    "produto" : {
+      "id" : "67257454-229e-4d18-92ce-d6df26c13cf5",
+      "nome" : "Mouse sem fio",
+      "preco" : 150.0
+    },
+    "quantidade" : 2
+  } ]
+}

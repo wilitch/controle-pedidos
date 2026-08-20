@@ -1,0 +1,31 @@
+<Pedido>
+  <id>dc1a815a-561a-42f0-961f-c499840ec421</id>
+  <cliente>
+    <id>d68a3c55-7324-43b2-b1e2-ae4ee2a62e60</id>
+    <nome>Ana Maria</nome>
+    <email>anamaria@gmail.com</email>
+  </cliente>
+  <dataHora>2026-08-08</dataHora>
+  <valor>10300.0</valor>
+  <status>PENDENTE</status>
+  <itensPedido>
+    <itensPedido>
+      <id>fd5c4962-c87c-4aed-ae31-889065a7adae</id>
+      <produto>
+        <id>1fc5170d-1440-4f5c-bf28-f746d68f725d</id>
+        <nome>Notebook Dell</nome>
+        <preco>5000.0</preco>
+      </produto>
+      <quantidade>2</quantidade>
+    </itensPedido>
+    <itensPedido>
+      <id>b4654a2a-9058-42d7-9747-88f467feeef4</id>
+      <produto>
+        <id>7bdf75a8-6f17-49af-b431-3af08f5e8afb</id>
+        <nome>Mouse sem fio</nome>
+        <preco>150.0</preco>
+      </produto>
+      <quantidade>2</quantidade>
+    </itensPedido>
+  </itensPedido>
+</Pedido>
